@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bog'lanish — GreenShop</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/responsive.css" />
+</head>
+<body data-page="contact">
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="container nav-container">
+      <a href="../index.html" class="logo">
+        <span class="logo-icon">G</span>
+        <span class="logo-text">Green<span>Shop</span></span>
+      </a>
+
+      <nav class="nav" id="navMenu">
+        <a href="../index.html" class="nav-link">Bosh sahifa</a>
+        <a href="products.html" class="nav-link">Mahsulotlar</a>
+        <a href="contact.html" class="nav-link active">Bog'lanish</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="cart-btn" id="cartBtn" aria-label="Savatni ochish">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="9" cy="21" r="1"></circle>
+            <circle cx="20" cy="21" r="1"></circle>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+          </svg>
+          <span class="cart-badge" id="cartCount">0</span>
+        </button>
+
+        <button class="hamburger" id="hamburger" aria-label="Menyuni ochish">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Page Banner -->
+  <section class="page-banner">
+    <div class="container" data-aos="fade-up">
+      <h1>Biz bilan bog'laning</h1>
+      <p>Har qanday savol, taklif yoki hamkorlik bo'yicha xabar qoldiring</p>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section">
+    <div class="container contact-grid">
+      <div class="contact-info" data-aos="fade-right">
+        <h2>Aloqa ma'lumotlari</h2>
+        <p>Biz har kuni sizning savollaringizga javob berishga tayyormiz.</p>
+
+        <div class="info-card">
+          <div class="info-icon">📍</div>
+          <div>
+            <h4>Manzil</h4>
+            <p>Toshkent shahri, Shayxontoxur tumani</p>
+          </div>
+        </div>
+
+        <div class="info-card">
+          <div class="info-icon">📞</div>
+          <div>
+            <h4>Telefon</h4>
+            <p>+998 90 123 45 67</p>
+          </div>
+        </div>
+
+        <div class="info-card">
+          <div class="info-icon">✉️</div>
+          <div>
+            <h4>Email</h4>
+            <p>info@greenshop.uz</p>
+          </div>
+        </div>
+
+        <div class="info-card">
+          <div class="info-icon">🕒</div>
+          <div>
+            <h4>Ish vaqti</h4>
+            <p>Dushanba - Shanba: 09:00 - 20:00</p>
+          </div>
+        </div>
+      </div>
+
+      <form class="contact-form" id="contactForm" data-aos="fade-left" novalidate>
+        <h2>Xabar yuborish</h2>
+        <div class="form-group">
+          <label for="fullName">Ismingiz</label>
+          <input type="text" id="fullName" placeholder="Masalan: Abdulloh" required />
+          <small class="error-text" id="nameError"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email manzilingiz</label>
+          <input type="email" id="email" placeholder="example@mail.com" required />
+          <small class="error-text" id="emailError"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="subject">Mavzu</label>
+          <input type="text" id="subject" placeholder="Buyurtma haqida savol" />
+        </div>
+
+        <div class="form-group">
+          <label for="message">Xabaringiz</label>
+          <textarea id="message" rows="5" placeholder="Xabaringizni shu yerga yozing..." required></textarea>
+          <small class="error-text" id="messageError"></small>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-block">Xabar yuborish</button>
+        <div class="form-success" id="formSuccess"></div>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="../index.html" class="logo footer-logo">
+          <span class="logo-icon">G</span>
+          <span class="logo-text">Green<span>Shop</span></span>
+        </a>
+        <p class="footer-desc">
+          Zamonaviy, qulay va ishonchli onlayn xarid qilish maydoni.
+        </p>
+      </div>
+      <div>
+        <h4>Sahifalar</h4>
+        <ul>
+          <li><a href="../index.html">Bosh sahifa</a></li>
+          <li><a href="products.html">Mahsulotlar</a></li>
+          <li><a href="contact.html">Bog'lanish</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Aloqa</h4>
+        <ul>
+          <li>Toshkent shahri, O'zbekiston</li>
+          <li>+998 90 123 45 67</li>
+          <li>info@greenshop.uz</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2026 GreenShop. Barcha huquqlar himoyalangan.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Cart Drawer -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-drawer" id="cartDrawer">
+    <div class="cart-header">
+      <h3>Savat</h3>
+      <button class="close-btn" id="closeCartBtn" aria-label="Yopish">&times;</button>
+    </div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-footer">
+      <div class="cart-total">
+        <span>Jami:</span>
+        <strong id="cartTotal">$0.00</strong>
+      </div>
+      <button class="btn btn-primary btn-block" id="checkoutBtn">Buyurtma berish</button>
+    </div>
+  </aside>
+
+  <!-- Back to top -->
+  <button class="back-to-top" id="backToTop" aria-label="Yuqoriga">↑</button>
+
+  <!-- Toast -->
+  <div class="toast" id="toast"></div>
+
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/contact.js"></script>
+</body>
+</html>

@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GreenShop — Zamonaviy Onlayn Do'kon</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body data-page="home">
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">G</span>
+        <span class="logo-text">Green<span>Shop</span></span>
+      </a>
+
+      <nav class="nav" id="navMenu">
+        <a href="index.html" class="nav-link active">Bosh sahifa</a>
+        <a href="pages/products.html" class="nav-link">Mahsulotlar</a>
+        <a href="pages/contact.html" class="nav-link">Bog'lanish</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="cart-btn" id="cartBtn" aria-label="Savatni ochish">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="9" cy="21" r="1"></circle>
+            <circle cx="20" cy="21" r="1"></circle>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+          </svg>
+          <span class="cart-badge" id="cartCount">0</span>
+        </button>
+
+        <button class="hamburger" id="hamburger" aria-label="Menyuni ochish">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="floating-shape shape-1"></div>
+    <div class="floating-shape shape-2"></div>
+    <div class="container hero-container">
+      <div class="hero-content" data-aos="fade-right">
+        <span class="hero-badge">Yangi kolleksiya 2026</span>
+        <h1>Sifatli mahsulotlar — <span>qulay narxlarda</span></h1>
+        <p>
+          GreenShop onlayn do'konida kundalik hayotingiz uchun kerakli eng sara mahsulotlarni tez va ishonchli xarid qiling.
+        </p>
+        <div class="hero-buttons">
+          <a href="pages/products.html" class="btn btn-primary">Xaridni boshlash</a>
+          <a href="pages/contact.html" class="btn btn-outline">Bog'lanish</a>
+        </div>
+        <div class="hero-stats">
+          <div>
+            <strong>30+</strong>
+            <span>Mahsulot turlari</span>
+          </div>
+          <div>
+            <strong>24/7</strong>
+            <span>Qo'llab-quvvatlash</span>
+          </div>
+          <div>
+            <strong>100%</strong>
+            <span>Sifat kafolati</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual" data-aos="fade-left" data-aos-delay="150">
+        <div class="hero-card">
+          <div class="hero-card-badge">🔥 Mashhur</div>
+          <img src="https://cdn.dummyjson.com/product-images/beauty/essence-mascara-lash-princess/thumbnail.webp" alt="Featured product" />
+          <div class="hero-card-info">
+            <h3>Tanlangan mahsulotlar</h3>
+            <p>Har kuni yangi chegirmalar va maxsus takliflar</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="section features-section">
+    <div class="container">
+      <div class="features-grid">
+        <div class="feature-card" data-aos="fade-up" data-aos-delay="0">
+          <div class="feature-icon">🚚</div>
+          <h3>Tez yetkazib berish</h3>
+          <p>Buyurtmangizni O'zbekiston bo'ylab qisqa muddatda yetkazamiz.</p>
+        </div>
+        <div class="feature-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="feature-icon">🛡️</div>
+          <h3>Ishonchli to'lov</h3>
+          <p>Xavfsiz va qulay to'lov tizimlari orqali xarid qiling.</p>
+        </div>
+        <div class="feature-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="feature-icon">↩️</div>
+          <h3>Oson qaytarish</h3>
+          <p>Mahsulot yoqmasa 14 kun ichida qaytarib berish imkoniyati.</p>
+        </div>
+        <div class="feature-card" data-aos="fade-up" data-aos-delay="300">
+          <div class="feature-icon">💬</div>
+          <h3>Doimiy yordam</h3>
+          <p>Har qanday savolingizga operatorlarimiz tezda javob beradi.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Products Section -->
+  <section class="section products-preview">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <div>
+          <span class="section-tag">Tavsiya etiladi</span>
+          <h2>Ommabop mahsulotlar</h2>
+        </div>
+        <a href="pages/products.html" class="btn btn-outline">Barchasini ko'rish →</a>
+      </div>
+
+      <div class="products-grid" id="homeProductsGrid">
+        <!-- JS orqali DummyJSON API dan yuklanadi -->
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Banner -->
+  <section class="section cta-section">
+    <div class="container">
+      <div class="cta-box" data-aos="zoom-in">
+        <div>
+          <h2>Savollaringiz bormi?</h2>
+          <p>Biz bilan bog'laning va o'zingizga mos mahsulotni tanlashda yordam oling.</p>
+        </div>
+        <a href="pages/contact.html" class="btn btn-light">Bizga yozing</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="logo footer-logo">
+          <span class="logo-icon">G</span>
+          <span class="logo-text">Green<span>Shop</span></span>
+        </a>
+        <p class="footer-desc">
+          Zamonaviy, qulay va ishonchli onlayn xarid qilish maydoni.
+        </p>
+      </div>
+      <div>
+        <h4>Sahifalar</h4>
+        <ul>
+          <li><a href="index.html">Bosh sahifa</a></li>
+          <li><a href="pages/products.html">Mahsulotlar</a></li>
+          <li><a href="pages/contact.html">Bog'lanish</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Aloqa</h4>
+        <ul>
+          <li>Toshkent shahri, O'zbekiston</li>
+          <li>+998 90 123 45 67</li>
+          <li>info@greenshop.uz</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2026 GreenShop. Barcha huquqlar himoyalangan.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Cart Drawer -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-drawer" id="cartDrawer">
+    <div class="cart-header">
+      <h3>Savat</h3>
+      <button class="close-btn" id="closeCartBtn" aria-label="Yopish">&times;</button>
+    </div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-footer">
+      <div class="cart-total">
+        <span>Jami:</span>
+        <strong id="cartTotal">$0.00</strong>
+      </div>
+      <button class="btn btn-primary btn-block" id="checkoutBtn">Buyurtma berish</button>
+    </div>
+  </aside>
+
+  <!-- Product Detail Modal -->
+  <div class="modal-overlay" id="productModal">
+    <div class="modal-content">
+      <button class="close-btn modal-close" id="closeModalBtn" aria-label="Yopish">&times;</button>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- Back to top -->
+  <button class="back-to-top" id="backToTop" aria-label="Yuqoriga">↑</button>
+
+  <!-- Toast -->
+  <div class="toast" id="toast"></div>
+
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/products.js"></script>
+</body>
+</html>
